@@ -1,0 +1,27 @@
+[2026-12-02T15:06:27+08:00] [log] /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/logs/train_method_snn/training_20261202_150627_925218.log
+[2026-12-02T15:06:28+08:00] [run] resume interrupted training seed=44 output=/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/models/method_snn_frame_delta_seed44
+[2026-12-02T15:06:28+08:00] [start] encoding=stft_frame_delta patients=chb01,chb02,chb03,chb04,chb05,chb06,chb07,chb08,chb09,chb10,chb11,chb12,chb13,chb14,chb15,chb16,chb17,chb18,chb19,chb20,chb21,chb22,chb23 mode=cv split_protocol=cnn epochs=50 batch_size=16 cache=/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache
+[2026-12-02T15:06:28+08:00] [patient] chb01: discovering eligible events and EDF files
+[2026-12-02T15:06:29+08:00] [resume] chb01 fold 1: completed, using /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/models/method_snn_frame_delta_seed44/chb01/cv/cnn/fold_01.json
+[2026-12-02T15:06:29+08:00] [resume] chb01 fold 2: completed, using /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/models/method_snn_frame_delta_seed44/chb01/cv/cnn/fold_02.json
+[2026-12-02T15:06:29+08:00] [resume] chb01 fold 3: completed, using /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/models/method_snn_frame_delta_seed44/chb01/cv/cnn/fold_03.json
+[2026-12-02T15:06:30+08:00] [resume] chb01 fold 4: completed, using /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/models/method_snn_frame_delta_seed44/chb01/cv/cnn/fold_04.json
+[2026-12-02T15:06:30+08:00] [resume] chb01 fold 5: completed, using /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/models/method_snn_frame_delta_seed44/chb01/cv/cnn/fold_05.json
+[2026-12-02T15:06:30+08:00] Traceback (most recent call last):
+[2026-12-02T15:06:30+08:00]   File "/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/code/train_method_snn.py", line 75, in _terminal_log
+[2026-12-02T15:06:30+08:00]     yield  # 保持原训练行为。
+[2026-12-02T15:06:30+08:00]   File "/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/code/train_method_snn.py", line 516, in main
+[2026-12-02T15:06:30+08:00]     _run_training(args, parser)  # 使用原参数执行现有训练流程。
+[2026-12-02T15:06:30+08:00]   File "/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/code/train_method_snn.py", line 619, in _run_training
+[2026-12-02T15:06:30+08:00]     reports = _run_within_training(args, parser)  # 全部训练完成后才返回模型列表。
+[2026-12-02T15:06:30+08:00]   File "/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/code/train_method_snn.py", line 557, in _run_within_training
+[2026-12-02T15:06:30+08:00]     reports.append(run_fold(args, patient, fold))  # 单折失败直接退出，不能提前开始 CHB24 测试。
+[2026-12-02T15:06:30+08:00]   File "/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/code/train_method_snn.py", line 334, in run_fold
+[2026-12-02T15:06:30+08:00]     result = json.loads(metrics_path.read_text(encoding="utf-8"))  # 读取既有结果。
+[2026-12-02T15:06:30+08:00]   File "/usr/lib/python3.10/json/__init__.py", line 346, in loads
+[2026-12-02T15:06:30+08:00]     return _default_decoder.decode(s)
+[2026-12-02T15:06:30+08:00]   File "/usr/lib/python3.10/json/decoder.py", line 337, in decode
+[2026-12-02T15:06:30+08:00]     obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+[2026-12-02T15:06:30+08:00]   File "/usr/lib/python3.10/json/decoder.py", line 355, in raw_decode
+[2026-12-02T15:06:30+08:00]     raise JSONDecodeError("Expecting value", s, err.value) from None
+[2026-12-02T15:06:30+08:00] json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)

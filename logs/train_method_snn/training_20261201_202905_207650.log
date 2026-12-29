@@ -1,0 +1,54 @@
+[2026-12-01T20:29:05+08:00] [log] /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/logs/train_method_snn/training_20261201_202905_207650.log
+[2026-12-01T20:29:05+08:00] [run] start new training seed=43 output=/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/models/method_snn_frame_delta_seed43
+[2026-12-01T20:29:05+08:00] [start] encoding=stft_frame_delta patients=chb01,chb02,chb03,chb04,chb05,chb06,chb07,chb08,chb09,chb10,chb11,chb12,chb13,chb14,chb15,chb16,chb17,chb18,chb19,chb20,chb21,chb22,chb23 mode=cv split_protocol=cnn epochs=50 batch_size=16 cache=/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache
+[2026-12-01T20:29:05+08:00] [2026-12-01T20:29:05+08:00] Patients:   0%|          | 0/23 [00:00<?, ?patient/s][2026-12-01T20:29:05+08:00] [patient] chb01: discovering eligible events and EDF files
+
+[2026-12-01T20:29:09+08:00] [2026-12-01T20:29:09+08:00] chb01 folds:   0%|          | 0/7 [00:00<?, ?fold/s][A[2026-12-01T20:29:09+08:00] [fold] chb01 cv 1: train=2820 validation=940 test=375 events=1/1/1
+
+[2026-12-01T20:29:10+08:00] [2026-12-01T20:29:10+08:00]                                                     [A[2026-12-01T20:29:10+08:00] Patients:   0%|          | 0/23 [00:05<?, ?patient/s]
+[2026-12-01T20:29:10+08:00] Traceback (most recent call last):
+[2026-12-01T20:29:10+08:00]   File "/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/code/train_method_snn.py", line 75, in _terminal_log
+[2026-12-01T20:29:10+08:00]     yield  # 保持原训练行为。
+[2026-12-01T20:29:10+08:00]   File "/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/code/train_method_snn.py", line 516, in main
+[2026-12-01T20:29:10+08:00]     _run_training(args, parser)  # 使用原参数执行现有训练流程。
+[2026-12-01T20:29:10+08:00]   File "/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/code/train_method_snn.py", line 619, in _run_training
+[2026-12-01T20:29:10+08:00]     reports = _run_within_training(args, parser)  # 全部训练完成后才返回模型列表。
+[2026-12-01T20:29:10+08:00]   File "/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/code/train_method_snn.py", line 557, in _run_within_training
+[2026-12-01T20:29:10+08:00]     reports.append(run_fold(args, patient, fold))  # 单折失败直接退出，不能提前开始 CHB24 测试。
+[2026-12-01T20:29:10+08:00]   File "/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/code/train_method_snn.py", line 346, in run_fold
+[2026-12-01T20:29:10+08:00]     optimizer = torch.optim.Adam((parameter for parameter in model.parameters() if parameter.requires_grad),  # 只更新可训练参数。
+[2026-12-01T20:29:10+08:00]   File "/home/zhaozihao/.local/lib/python3.10/site-packages/torch/optim/adam.py", line 102, in __init__
+[2026-12-01T20:29:10+08:00]     super().__init__(params, defaults)
+[2026-12-01T20:29:10+08:00]   File "/home/zhaozihao/.local/lib/python3.10/site-packages/torch/optim/optimizer.py", line 424, in __init__
+[2026-12-01T20:29:10+08:00]     self.add_param_group(cast(dict[str, Any], param_group))
+[2026-12-01T20:29:10+08:00]   File "/home/zhaozihao/.local/lib/python3.10/site-packages/torch/_compile.py", line 47, in inner
+[2026-12-01T20:29:10+08:00]     import torch._dynamo
+[2026-12-01T20:29:10+08:00]   File "/home/zhaozihao/.local/lib/python3.10/site-packages/torch/_dynamo/__init__.py", line 80, in <module>
+[2026-12-01T20:29:10+08:00]     from .polyfills import loader as _  # usort: skip
+[2026-12-01T20:29:10+08:00]   File "/home/zhaozihao/.local/lib/python3.10/site-packages/torch/_dynamo/polyfills/loader.py", line 36, in <module>
+[2026-12-01T20:29:10+08:00]     POLYFILLED_MODULES: tuple["ModuleType", ...] = tuple(
+[2026-12-01T20:29:10+08:00]   File "/home/zhaozihao/.local/lib/python3.10/site-packages/torch/_dynamo/polyfills/loader.py", line 37, in <genexpr>
+[2026-12-01T20:29:10+08:00]     importlib.import_module(f".{submodule}", package=polyfills.__name__)
+[2026-12-01T20:29:10+08:00]   File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+[2026-12-01T20:29:10+08:00]     return _bootstrap._gcd_import(name[level:], package, level)
+[2026-12-01T20:29:10+08:00]   File "/home/zhaozihao/.local/lib/python3.10/site-packages/torch/_dynamo/polyfills/operator.py", line 74, in <module>
+[2026-12-01T20:29:10+08:00]     def concat(a: Sequence[_T], b: Sequence[_T2], /) -> Sequence[_T | _T2]:
+[2026-12-01T20:29:10+08:00]   File "/home/zhaozihao/.local/lib/python3.10/site-packages/torch/_dynamo/decorators.py", line 913, in wrapper
+[2026-12-01T20:29:10+08:00]     original_sig = inspect.signature(original_fn)
+[2026-12-01T20:29:10+08:00]   File "/usr/lib/python3.10/inspect.py", line 3254, in signature
+[2026-12-01T20:29:10+08:00]     return Signature.from_callable(obj, follow_wrapped=follow_wrapped,
+[2026-12-01T20:29:10+08:00]   File "/usr/lib/python3.10/inspect.py", line 3002, in from_callable
+[2026-12-01T20:29:10+08:00]     return _signature_from_callable(obj, sigcls=cls,
+[2026-12-01T20:29:10+08:00]   File "/usr/lib/python3.10/inspect.py", line 2468, in _signature_from_callable
+[2026-12-01T20:29:10+08:00]     return _signature_from_builtin(sigcls, obj,
+[2026-12-01T20:29:10+08:00]   File "/usr/lib/python3.10/inspect.py", line 2277, in _signature_from_builtin
+[2026-12-01T20:29:10+08:00]     return _signature_fromstr(cls, func, s, skip_bound_arg)
+[2026-12-01T20:29:10+08:00]   File "/usr/lib/python3.10/inspect.py", line 2225, in _signature_fromstr
+[2026-12-01T20:29:10+08:00]     p(name, default)
+[2026-12-01T20:29:10+08:00]   File "/usr/lib/python3.10/inspect.py", line 2214, in p
+[2026-12-01T20:29:10+08:00]     parameters.append(Parameter(name, kind, default=default, annotation=empty))
+[2026-12-01T20:29:10+08:00]   File "/usr/lib/python3.10/inspect.py", line 2639, in __init__
+[2026-12-01T20:29:10+08:00]     self._kind = _ParameterKind(kind)
+[2026-12-01T20:29:10+08:00]   File "/usr/lib/python3.10/enum.py", line 359, in __call__
+[2026-12-01T20:29:10+08:00]     def __call__(cls, value, names=None, *, module=None, qualname=None, type=None, start=1):
+[2026-12-01T20:29:10+08:00] KeyboardInterrupt

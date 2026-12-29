@@ -1,0 +1,16 @@
+作用：记录提交整理时对当前SNN流程的合成数据验证。
+输入：临时合成STFT、分组引用和小型ALIF模型；不读取真实EEG。
+输出：以下4项流程检查结果；测试临时数据和结果自动清理。
+
+使用当前环境执行：python -m unittest -v test_method_snn_workflow
+MNE和Matplotlib缓存定向到提交目录内的.gitignore忽略目录。
+
+test_chb24_excluded_from_training ... ok
+test_epoch_history_and_saved_model_transfer ... ok
+test_metric_definitions ... ok
+test_stage_order_and_training_failure ... ok
+
+Ran 4 tests in 1.512s
+OK
+
+环境提示：当前Matplotlib检测到多份安装，Axes3D不可用；测试中未使用3D绘图，四项检查全部通过。

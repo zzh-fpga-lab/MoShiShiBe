@@ -1,0 +1,147 @@
+{
+  "seeds": {
+    "42": {
+      "status": "completed",
+      "within": {
+        "completed_models": 101,
+        "fold_mean": {
+          "accuracy": 0.7051406738476659,
+          "sensitivity": 0.5963799504950495,
+          "specificity": 0.6714511680444742,
+          "f1": 0.43650710735367376,
+          "auc_roc": 0.676589189040329,
+          "auc_pr": 0.47796241831334285,
+          "window_false_positives_per_hour": 42.241992679996166
+        }
+      },
+      "chb24": {
+        "completed_models": 101,
+        "fold_mean": {
+          "accuracy": 0.5091389872932247,
+          "sensitivity": 0.49997421617161714,
+          "specificity": 0.5421837958443732,
+          "f1": 0.5743680512720888,
+          "auc_roc": 0.5345408578049706,
+          "auc_pr": 0.8358552297376827,
+          "window_false_positives_per_hour": 58.86208339143773
+        }
+      }
+    },
+    "43": {
+      "status": "completed",
+      "within": {
+        "completed_models": 101,
+        "fold_mean": {
+          "accuracy": 0.6962681024734315,
+          "sensitivity": 0.604269801980198,
+          "specificity": 0.6596516309599365,
+          "f1": 0.4412689205658921,
+          "auc_roc": 0.6727732532105499,
+          "auc_pr": 0.47877747164881024,
+          "window_false_positives_per_hour": 43.75907601943674
+        }
+      },
+      "chb24": {
+        "completed_models": 101,
+        "fold_mean": {
+          "accuracy": 0.5031136141137049,
+          "sensitivity": 0.4944049092409241,
+          "specificity": 0.5345140147817599,
+          "f1": 0.5635499657931862,
+          "auc_roc": 0.5250769217546755,
+          "auc_pr": 0.8322439353766207,
+          "window_false_positives_per_hour": 59.848198099488016
+        }
+      }
+    },
+    "44": {
+      "status": "completed",
+      "within": {
+        "completed_models": 101,
+        "fold_mean": {
+          "accuracy": 0.6963514470307811,
+          "sensitivity": 0.5994740099009901,
+          "specificity": 0.6569507471308778,
+          "f1": 0.43700689881203186,
+          "auc_roc": 0.6740273670159369,
+          "auc_pr": 0.4835980309252073,
+          "window_false_positives_per_hour": 44.106332511744284
+        }
+      },
+      "chb24": {
+        "completed_models": 101,
+        "fold_mean": {
+          "accuracy": 0.5071406223191126,
+          "sensitivity": 0.502642842409241,
+          "specificity": 0.5233579695997769,
+          "f1": 0.5719702401410434,
+          "auc_roc": 0.5421275072049458,
+          "auc_pr": 0.8414442269145108,
+          "window_false_positives_per_hour": 61.28254676574297
+        }
+      }
+    }
+  },
+  "three_seed_summary": {
+    "within": {
+      "accuracy": {
+        "mean": 0.6992534077839595,
+        "seed_sample_std": 0.005098692269343339
+      },
+      "sensitivity": {
+        "mean": 0.6000412541254125,
+        "seed_sample_std": 0.003975394775620425
+      },
+      "specificity": {
+        "mean": 0.6626845153784295,
+        "seed_sample_std": 0.007711312637276471
+      },
+      "f1": {
+        "mean": 0.43826097557719923,
+        "seed_sample_std": 0.0026169156781818263
+      },
+      "auc_roc": {
+        "mean": 0.6744632697556053,
+        "seed_sample_std": 0.0019449550028434676
+      },
+      "auc_pr": {
+        "mean": 0.4801126402957868,
+        "seed_sample_std": 0.0030458231834191163
+      },
+      "window_false_positives_per_hour": {
+        "mean": 43.369133737059066,
+        "seed_sample_std": 0.9914544819355474
+      }
+    },
+    "chb24": {
+      "accuracy": {
+        "mean": 0.5064644079086807,
+        "seed_sample_std": 0.0030690763976766507
+      },
+      "sensitivity": {
+        "mean": 0.4990073226072607,
+        "seed_sample_std": 0.00420321877791402
+      },
+      "specificity": {
+        "mean": 0.53335192674197,
+        "seed_sample_std": 0.009466560616565001
+      },
+      "f1": {
+        "mean": 0.5699627524021061,
+        "seed_sample_std": 0.00568157096441631
+      },
+      "auc_roc": {
+        "mean": 0.5339150955881973,
+        "seed_sample_std": 0.008542499623248385
+      },
+      "auc_pr": {
+        "mean": 0.8365144640096047,
+        "seed_sample_std": 0.004635437785635863
+      },
+      "window_false_positives_per_hour": {
+        "mean": 59.997609418889574,
+        "seed_sample_std": 1.2171292221297891
+      }
+    }
+  }
+}

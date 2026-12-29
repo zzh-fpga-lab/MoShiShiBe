@@ -1,0 +1,10 @@
+# 作用：列出项目运行和测试所需的 Python 第三方依赖。
+# 输入：运行 pip install -r code/requirements.txt 时读取本文件。
+# 输出：依赖安装到当前 Python 环境；本文件不生成项目数据。
+numpy
+scipy
+mne
+torch
+rockpool
+matplotlib
+tqdm

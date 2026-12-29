@@ -1,0 +1,1632 @@
+/home/zhaozihao/.local/lib/python3.10/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+[log] /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/logs/train_method_snn/training_20261125_121822_089662.log
+[run] start new training output=/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/models/method_snn_frame_delta
+[start] encoding=stft_frame_delta patients=chb01,chb02,chb03,chb04,chb05,chb06,chb07,chb08,chb09,chb10,chb11,chb12,chb13,chb14,chb15,chb16,chb17,chb18,chb19,chb20,chb21,chb22,chb23 mode=cv split_protocol=cnn epochs=50 batch_size=16 cache=/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache
+[patient] chb01: discovering eligible events and EDF files
+[fold] chb01 cv 1: train=2820 validation=940 test=375 events=1/1/1
+[train] chb01 fold 1 epoch 1/50: 177 batches
+[cache] chb01/chb01_04.edf onset=1467: reading 30-minute EDF segment
+[cache] chb01/chb01_04.edf onset=1467: 100/316 windows
+[cache] chb01/chb01_04.edf onset=1467: 200/316 windows
+[cache] chb01/chb01_04.edf onset=1467: 300/316 windows
+[cache] chb01/chb01_04.edf onset=1467: 316/316 windows
+[cache] /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache/chb01/chb01_04_onset1467_method_snn.npz: compressing 316 windows
+[cache] ready: /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache/chb01/chb01_04_onset1467_method_snn.npz
+[cache] chb01/chb01_18.edf onset=1720: reading 30-minute EDF segment
+[cache] chb01/chb01_18.edf onset=1720: 100/316 windows
+[cache] chb01/chb01_18.edf onset=1720: 200/316 windows
+[cache] chb01/chb01_18.edf onset=1720: 300/316 windows
+[cache] chb01/chb01_18.edf onset=1720: 316/316 windows
+[cache] /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache/chb01/chb01_18_onset1720_method_snn.npz: compressing 316 windows
+[cache] ready: /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache/chb01/chb01_18_onset1720_method_snn.npz
+[cache] chb01/chb01_16.edf onset=1015: reading 30-minute EDF segment
+[cache] chb01/chb01_16.edf onset=1015: 100/316 windows
+[cache] chb01/chb01_16.edf onset=1015: 200/316 windows
+[cache] chb01/chb01_16.edf onset=1015: 300/316 windows
+[cache] chb01/chb01_16.edf onset=1015: 316/316 windows
+[cache] /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache/chb01/chb01_16_onset1015_method_snn.npz: compressing 316 windows
+[cache] ready: /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache/chb01/chb01_16_onset1015_method_snn.npz
+[cache] chb01/chb01_15.edf onset=1732: reading 30-minute EDF segment
+[cache] chb01/chb01_15.edf onset=1732: 100/316 windows
+[cache] chb01/chb01_15.edf onset=1732: 200/316 windows
+[cache] chb01/chb01_15.edf onset=1732: 300/316 windows
+[cache] chb01/chb01_15.edf onset=1732: 316/316 windows
+[cache] /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache/chb01/chb01_15_onset1732_method_snn.npz: compressing 316 windows
+[cache] ready: /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache/chb01/chb01_15_onset1732_method_snn.npz
+[cache] chb01/chb01_21.edf onset=327: reading 30-minute EDF segment
+[cache] chb01/chb01_21.edf onset=327: 100/316 windows
+[cache] chb01/chb01_21.edf onset=327: 200/316 windows
+[cache] chb01/chb01_21.edf onset=327: 300/316 windows
+[cache] chb01/chb01_21.edf onset=327: 316/316 windows
+[cache] /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache/chb01/chb01_21_onset327_method_snn.npz: compressing 316 windows
+[cache] ready: /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache/chb01/chb01_21_onset327_method_snn.npz
+[train] chb01 fold 1 epoch 1: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 1: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 1: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 1: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 1: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 1: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 1: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 1: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 1: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 1: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 1: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 1: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 1: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 1: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 1: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 1: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 1: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 1: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 1: 940 windows
+[cache] chb01/chb01_26.edf onset=1862: reading 30-minute EDF segment
+[cache] chb01/chb01_26.edf onset=1862: 100/316 windows
+[cache] chb01/chb01_26.edf onset=1862: 200/316 windows
+[cache] chb01/chb01_26.edf onset=1862: 300/316 windows
+[cache] chb01/chb01_26.edf onset=1862: 316/316 windows
+[cache] /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache/chb01/chb01_26_onset1862_method_snn.npz: compressing 316 windows
+[cache] ready: /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache/chb01/chb01_26_onset1862_method_snn.npz
+[epoch] chb01 fold 1 1/50  time=63.8s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9304  误报数=52  FPR=0.0372  窗口误报/小时=4.7823
+  train: loss=0.1290  accuracy=0.9465  balanced=0.9466
+    precision=0.9622  recall=0.9304  F1=0.9460
+    specificity=0.9628  NPV=0.9315
+    AUC-PR=0.9910  AUC-ROC=0.9885
+    TP=1323  FP=52  FN=99  TN=1346
+    samples=2820  positive=1422  predicted_positive=1375
+  [敏感度与误报] validation: sensitivity=0.7954  误报数=2  FPR=0.0043  窗口误报/小时=0.5518
+  validation: loss=0.3012  accuracy=0.8947  balanced=0.8955
+    precision=0.9947  recall=0.7954  F1=0.8839
+    specificity=0.9957  NPV=0.8271
+    AUC-PR=0.9783  AUC-ROC=0.9712
+    TP=377  FP=2  FN=97  TN=464
+    samples=940  positive=474  predicted_positive=379
+  best_val_loss=0.3012  epochs_without_improvement=0
+[train] chb01 fold 1 epoch 2/50: 177 batches
+[train] chb01 fold 1 epoch 2: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 2: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 2: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 2: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 2: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 2: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 2: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 2: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 2: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 2: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 2: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 2: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 2: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 2: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 2: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 2: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 2: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 2: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 2: 940 windows
+[epoch] chb01 fold 1 2/50  time=102.4s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9972  误报数=1  FPR=0.0007  窗口误报/小时=0.0920
+  train: loss=0.0081  accuracy=0.9982  balanced=0.9982
+    precision=0.9993  recall=0.9972  F1=0.9982
+    specificity=0.9993  NPV=0.9971
+    AUC-PR=0.9997  AUC-ROC=0.9997
+    TP=1418  FP=1  FN=4  TN=1397
+    samples=2820  positive=1422  predicted_positive=1419
+  [敏感度与误报] validation: sensitivity=0.7869  误报数=1  FPR=0.0021  窗口误报/小时=0.2759
+  validation: loss=0.3715  accuracy=0.8915  balanced=0.8924
+    precision=0.9973  recall=0.7869  F1=0.8797
+    specificity=0.9979  NPV=0.8216
+    AUC-PR=0.9807  AUC-ROC=0.9762
+    TP=373  FP=1  FN=101  TN=465
+    samples=940  positive=474  predicted_positive=374
+  best_val_loss=0.3012  epochs_without_improvement=1
+[train] chb01 fold 1 epoch 3/50: 177 batches
+[train] chb01 fold 1 epoch 3: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 3: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 3: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 3: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 3: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 3: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 3: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 3: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 3: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 3: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 3: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 3: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 3: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 3: batch 140/177, samples=2240
+/home/zhaozihao/.local/lib/python3.10/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+[log] /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/logs/train_method_snn/training_20261125_130952_322877.log
+[run] resume interrupted training output=/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/models/method_snn_frame_delta
+[start] encoding=stft_frame_delta patients=chb01,chb02,chb03,chb04,chb05,chb06,chb07,chb08,chb09,chb10,chb11,chb12,chb13,chb14,chb15,chb16,chb17,chb18,chb19,chb20,chb21,chb22,chb23 mode=cv split_protocol=cnn epochs=50 batch_size=16 cache=/media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache
+[patient] chb01: discovering eligible events and EDF files
+[fold] chb01 cv 1: train=2820 validation=940 test=375 events=1/1/1
+[resume] chb01 fold 1: continuing at epoch 3/50
+[train] chb01 fold 1 epoch 3/50: 177 batches
+[train] chb01 fold 1 epoch 3: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 3: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 3: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 3: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 3: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 3: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 3: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 3: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 3: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 3: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 3: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 3: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 3: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 3: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 3: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 3: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 3: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 3: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 3: 940 windows
+[epoch] chb01 fold 1 3/50  time=37.5s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9986  误报数=1  FPR=0.0007  窗口误报/小时=0.0920
+  train: loss=0.0055  accuracy=0.9989  balanced=0.9989
+    precision=0.9993  recall=0.9986  F1=0.9989
+    specificity=0.9993  NPV=0.9986
+    AUC-PR=0.9999  AUC-ROC=0.9999
+    TP=1420  FP=1  FN=2  TN=1397
+    samples=2820  positive=1422  predicted_positive=1421
+  [敏感度与误报] validation: sensitivity=0.8354  误报数=1  FPR=0.0021  窗口误报/小时=0.2759
+  validation: loss=0.3681  accuracy=0.9160  balanced=0.9166
+    precision=0.9975  recall=0.8354  F1=0.9093
+    specificity=0.9979  NPV=0.8564
+    AUC-PR=0.9823  AUC-ROC=0.9774
+    TP=396  FP=1  FN=78  TN=465
+    samples=940  positive=474  predicted_positive=397
+  best_val_loss=0.3012  epochs_without_improvement=2
+[train] chb01 fold 1 epoch 4/50: 177 batches
+[train] chb01 fold 1 epoch 4: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 4: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 4: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 4: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 4: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 4: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 4: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 4: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 4: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 4: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 4: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 4: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 4: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 4: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 4: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 4: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 4: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 4: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 4: 940 windows
+[epoch] chb01 fold 1 4/50  time=31.5s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9979  误报数=1  FPR=0.0007  窗口误报/小时=0.0920
+  train: loss=0.0053  accuracy=0.9986  balanced=0.9986
+    precision=0.9993  recall=0.9979  F1=0.9986
+    specificity=0.9993  NPV=0.9979
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1419  FP=1  FN=3  TN=1397
+    samples=2820  positive=1422  predicted_positive=1420
+  [敏感度与误报] validation: sensitivity=0.8734  误报数=20  FPR=0.0429  窗口误报/小时=5.5181
+  validation: loss=0.2852  accuracy=0.9149  balanced=0.9152
+    precision=0.9539  recall=0.8734  F1=0.9119
+    specificity=0.9571  NPV=0.8814
+    AUC-PR=0.9778  AUC-ROC=0.9728
+    TP=414  FP=20  FN=60  TN=446
+    samples=940  positive=474  predicted_positive=434
+  best_val_loss=0.2852  epochs_without_improvement=0
+[train] chb01 fold 1 epoch 5/50: 177 batches
+[train] chb01 fold 1 epoch 5: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 5: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 5: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 5: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 5: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 5: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 5: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 5: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 5: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 5: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 5: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 5: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 5: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 5: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 5: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 5: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 5: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 5: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 5: 940 windows
+[epoch] chb01 fold 1 5/50  time=23.4s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9986  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0038  accuracy=0.9993  balanced=0.9993
+    precision=1.0000  recall=0.9986  F1=0.9993
+    specificity=1.0000  NPV=0.9986
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1420  FP=0  FN=2  TN=1398
+    samples=2820  positive=1422  predicted_positive=1420
+  [敏感度与误报] validation: sensitivity=0.8650  误报数=16  FPR=0.0343  窗口误报/小时=4.4145
+  validation: loss=0.2871  accuracy=0.9149  balanced=0.9153
+    precision=0.9624  recall=0.8650  F1=0.9111
+    specificity=0.9657  NPV=0.8755
+    AUC-PR=0.9777  AUC-ROC=0.9729
+    TP=410  FP=16  FN=64  TN=450
+    samples=940  positive=474  predicted_positive=426
+  best_val_loss=0.2852  epochs_without_improvement=1
+[train] chb01 fold 1 epoch 6/50: 177 batches
+[train] chb01 fold 1 epoch 6: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 6: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 6: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 6: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 6: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 6: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 6: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 6: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 6: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 6: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 6: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 6: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 6: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 6: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 6: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 6: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 6: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 6: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 6: 940 windows
+[epoch] chb01 fold 1 6/50  time=35.5s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9986  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0041  accuracy=0.9993  balanced=0.9993
+    precision=1.0000  recall=0.9986  F1=0.9993
+    specificity=1.0000  NPV=0.9986
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1420  FP=0  FN=2  TN=1398
+    samples=2820  positive=1422  predicted_positive=1420
+  [敏感度与误报] validation: sensitivity=0.9852  误报数=129  FPR=0.2768  窗口误报/小时=35.5917
+  validation: loss=0.5282  accuracy=0.8553  balanced=0.8542
+    precision=0.7836  recall=0.9852  F1=0.8729
+    specificity=0.7232  NPV=0.9797
+    AUC-PR=0.9798  AUC-ROC=0.9767
+    TP=467  FP=129  FN=7  TN=337
+    samples=940  positive=474  predicted_positive=596
+  best_val_loss=0.2852  epochs_without_improvement=2
+[train] chb01 fold 1 epoch 7/50: 177 batches
+[train] chb01 fold 1 epoch 7: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 7: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 7: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 7: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 7: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 7: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 7: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 7: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 7: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 7: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 7: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 7: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 7: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 7: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 7: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 7: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 7: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 7: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 7: 940 windows
+[epoch] chb01 fold 1 7/50  time=28.3s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9993  误报数=1  FPR=0.0007  窗口误报/小时=0.0920
+  train: loss=0.0030  accuracy=0.9993  balanced=0.9993
+    precision=0.9993  recall=0.9993  F1=0.9993
+    specificity=0.9993  NPV=0.9993
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1421  FP=1  FN=1  TN=1397
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.8987  误报数=66  FPR=0.1416  窗口误报/小时=18.2097
+  validation: loss=0.3893  accuracy=0.8787  balanced=0.8786
+    precision=0.8659  recall=0.8987  F1=0.8820
+    specificity=0.8584  NPV=0.8929
+    AUC-PR=0.9727  AUC-ROC=0.9673
+    TP=426  FP=66  FN=48  TN=400
+    samples=940  positive=474  predicted_positive=492
+  best_val_loss=0.2852  epochs_without_improvement=3
+[train] chb01 fold 1 epoch 8/50: 177 batches
+[train] chb01 fold 1 epoch 8: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 8: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 8: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 8: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 8: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 8: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 8: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 8: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 8: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 8: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 8: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 8: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 8: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 8: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 8: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 8: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 8: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 8: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 8: 940 windows
+[epoch] chb01 fold 1 8/50  time=31.6s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9993  误报数=1  FPR=0.0007  窗口误报/小时=0.0920
+  train: loss=0.0044  accuracy=0.9993  balanced=0.9993
+    precision=0.9993  recall=0.9993  F1=0.9993
+    specificity=0.9993  NPV=0.9993
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1421  FP=1  FN=1  TN=1397
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.8945  误报数=1  FPR=0.0021  窗口误报/小时=0.2759
+  validation: loss=0.1794  accuracy=0.9457  balanced=0.9462
+    precision=0.9976  recall=0.8945  F1=0.9433
+    specificity=0.9979  NPV=0.9029
+    AUC-PR=0.9860  AUC-ROC=0.9823
+    TP=424  FP=1  FN=50  TN=465
+    samples=940  positive=474  predicted_positive=425
+  best_val_loss=0.1794  epochs_without_improvement=0
+[train] chb01 fold 1 epoch 9/50: 177 batches
+[train] chb01 fold 1 epoch 9: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 9: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 9: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 9: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 9: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 9: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 9: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 9: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 9: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 9: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 9: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 9: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 9: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 9: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 9: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 9: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 9: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 9: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 9: 940 windows
+[epoch] chb01 fold 1 9/50  time=30.1s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9993  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0024  accuracy=0.9996  balanced=0.9996
+    precision=1.0000  recall=0.9993  F1=0.9996
+    specificity=1.0000  NPV=0.9993
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1421  FP=0  FN=1  TN=1398
+    samples=2820  positive=1422  predicted_positive=1421
+  [敏感度与误报] validation: sensitivity=0.9051  误报数=83  FPR=0.1781  窗口误报/小时=22.9001
+  validation: loss=0.4494  accuracy=0.8638  balanced=0.8635
+    precision=0.8379  recall=0.9051  F1=0.8702
+    specificity=0.8219  NPV=0.8949
+    AUC-PR=0.9686  AUC-ROC=0.9629
+    TP=429  FP=83  FN=45  TN=383
+    samples=940  positive=474  predicted_positive=512
+  best_val_loss=0.1794  epochs_without_improvement=1
+[train] chb01 fold 1 epoch 10/50: 177 batches
+[train] chb01 fold 1 epoch 10: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 10: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 10: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 10: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 10: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 10: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 10: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 10: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 10: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 10: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 10: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 10: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 10: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 10: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 10: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 10: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 10: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 10: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 10: 940 windows
+[epoch] chb01 fold 1 10/50  time=29.1s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9993  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0017  accuracy=0.9996  balanced=0.9996
+    precision=1.0000  recall=0.9993  F1=0.9996
+    specificity=1.0000  NPV=0.9993
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1421  FP=0  FN=1  TN=1398
+    samples=2820  positive=1422  predicted_positive=1421
+  [敏感度与误报] validation: sensitivity=0.9304  误报数=4  FPR=0.0086  窗口误报/小时=1.1036
+  validation: loss=0.1413  accuracy=0.9606  balanced=0.9609
+    precision=0.9910  recall=0.9304  F1=0.9597
+    specificity=0.9914  NPV=0.9333
+    AUC-PR=0.9904  AUC-ROC=0.9881
+    TP=441  FP=4  FN=33  TN=462
+    samples=940  positive=474  predicted_positive=445
+  best_val_loss=0.1413  epochs_without_improvement=0
+[train] chb01 fold 1 epoch 11/50: 177 batches
+[train] chb01 fold 1 epoch 11: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 11: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 11: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 11: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 11: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 11: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 11: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 11: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 11: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 11: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 11: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 11: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 11: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 11: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 11: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 11: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 11: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 11: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 11: 940 windows
+[epoch] chb01 fold 1 11/50  time=26.9s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9993  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0012  accuracy=0.9996  balanced=0.9996
+    precision=1.0000  recall=0.9993  F1=0.9996
+    specificity=1.0000  NPV=0.9993
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1421  FP=0  FN=1  TN=1398
+    samples=2820  positive=1422  predicted_positive=1421
+  [敏感度与误报] validation: sensitivity=0.8608  误报数=19  FPR=0.0408  窗口误报/小时=5.2422
+  validation: loss=0.3914  accuracy=0.9096  balanced=0.9100
+    precision=0.9555  recall=0.8608  F1=0.9057
+    specificity=0.9592  NPV=0.8713
+    AUC-PR=0.9761  AUC-ROC=0.9702
+    TP=408  FP=19  FN=66  TN=447
+    samples=940  positive=474  predicted_positive=427
+  best_val_loss=0.1413  epochs_without_improvement=1
+[train] chb01 fold 1 epoch 12/50: 177 batches
+[train] chb01 fold 1 epoch 12: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 12: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 12: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 12: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 12: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 12: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 12: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 12: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 12: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 12: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 12: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 12: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 12: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 12: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 12: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 12: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 12: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 12: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 12: 940 windows
+[epoch] chb01 fold 1 12/50  time=27.7s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9993  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0023  accuracy=0.9996  balanced=0.9996
+    precision=1.0000  recall=0.9993  F1=0.9996
+    specificity=1.0000  NPV=0.9993
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1421  FP=0  FN=1  TN=1398
+    samples=2820  positive=1422  predicted_positive=1421
+  [敏感度与误报] validation: sensitivity=0.9156  误报数=38  FPR=0.0815  窗口误报/小时=10.4844
+  validation: loss=0.2721  accuracy=0.9170  balanced=0.9170
+    precision=0.9195  recall=0.9156  F1=0.9175
+    specificity=0.9185  NPV=0.9145
+    AUC-PR=0.9806  AUC-ROC=0.9765
+    TP=434  FP=38  FN=40  TN=428
+    samples=940  positive=474  predicted_positive=472
+  best_val_loss=0.1413  epochs_without_improvement=2
+[train] chb01 fold 1 epoch 13/50: 177 batches
+[train] chb01 fold 1 epoch 13: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 13: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 13: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 13: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 13: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 13: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 13: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 13: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 13: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 13: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 13: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 13: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 13: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 13: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 13: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 13: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 13: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 13: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 13: 940 windows
+[epoch] chb01 fold 1 13/50  time=30.0s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9993  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0019  accuracy=0.9996  balanced=0.9996
+    precision=1.0000  recall=0.9993  F1=0.9996
+    specificity=1.0000  NPV=0.9993
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1421  FP=0  FN=1  TN=1398
+    samples=2820  positive=1422  predicted_positive=1421
+  [敏感度与误报] validation: sensitivity=0.9156  误报数=11  FPR=0.0236  窗口误报/小时=3.0349
+  validation: loss=0.1280  accuracy=0.9457  balanced=0.9460
+    precision=0.9753  recall=0.9156  F1=0.9445
+    specificity=0.9764  NPV=0.9192
+    AUC-PR=0.9925  AUC-ROC=0.9913
+    TP=434  FP=11  FN=40  TN=455
+    samples=940  positive=474  predicted_positive=445
+  best_val_loss=0.1280  epochs_without_improvement=0
+[train] chb01 fold 1 epoch 14/50: 177 batches
+[train] chb01 fold 1 epoch 14: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 14: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 14: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 14: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 14: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 14: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 14: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 14: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 14: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 14: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 14: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 14: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 14: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 14: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 14: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 14: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 14: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 14: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 14: 940 windows
+[epoch] chb01 fold 1 14/50  time=28.8s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9993  误报数=1  FPR=0.0007  窗口误报/小时=0.0920
+  train: loss=0.0021  accuracy=0.9993  balanced=0.9993
+    precision=0.9993  recall=0.9993  F1=0.9993
+    specificity=0.9993  NPV=0.9993
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1421  FP=1  FN=1  TN=1397
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.9747  误报数=130  FPR=0.2790  窗口误报/小时=35.8676
+  validation: loss=0.2301  accuracy=0.8489  balanced=0.8479
+    precision=0.7804  recall=0.9747  F1=0.8668
+    specificity=0.7210  NPV=0.9655
+    AUC-PR=0.9864  AUC-ROC=0.9835
+    TP=462  FP=130  FN=12  TN=336
+    samples=940  positive=474  predicted_positive=592
+  best_val_loss=0.1280  epochs_without_improvement=1
+[train] chb01 fold 1 epoch 15/50: 177 batches
+[train] chb01 fold 1 epoch 15: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 15: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 15: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 15: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 15: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 15: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 15: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 15: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 15: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 15: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 15: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 15: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 15: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 15: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 15: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 15: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 15: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 15: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 15: 940 windows
+[epoch] chb01 fold 1 15/50  time=33.7s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9993  误报数=1  FPR=0.0007  窗口误报/小时=0.0920
+  train: loss=0.0034  accuracy=0.9993  balanced=0.9993
+    precision=0.9993  recall=0.9993  F1=0.9993
+    specificity=0.9993  NPV=0.9993
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1421  FP=1  FN=1  TN=1397
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.9557  误报数=119  FPR=0.2554  窗口误报/小时=32.8326
+  validation: loss=0.5191  accuracy=0.8511  balanced=0.8502
+    precision=0.7920  recall=0.9557  F1=0.8662
+    specificity=0.7446  NPV=0.9429
+    AUC-PR=0.9770  AUC-ROC=0.9730
+    TP=453  FP=119  FN=21  TN=347
+    samples=940  positive=474  predicted_positive=572
+  best_val_loss=0.1280  epochs_without_improvement=2
+[train] chb01 fold 1 epoch 16/50: 177 batches
+[train] chb01 fold 1 epoch 16: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 16: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 16: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 16: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 16: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 16: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 16: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 16: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 16: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 16: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 16: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 16: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 16: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 16: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 16: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 16: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 16: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 16: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 16: 940 windows
+[epoch] chb01 fold 1 16/50  time=29.6s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9993  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0009  accuracy=0.9996  balanced=0.9996
+    precision=1.0000  recall=0.9993  F1=0.9996
+    specificity=1.0000  NPV=0.9993
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1421  FP=0  FN=1  TN=1398
+    samples=2820  positive=1422  predicted_positive=1421
+  [敏感度与误报] validation: sensitivity=0.9747  误报数=122  FPR=0.2618  窗口误报/小时=33.6603
+  validation: loss=0.4499  accuracy=0.8574  balanced=0.8564
+    precision=0.7911  recall=0.9747  F1=0.8733
+    specificity=0.7382  NPV=0.9663
+    AUC-PR=0.9862  AUC-ROC=0.9837
+    TP=462  FP=122  FN=12  TN=344
+    samples=940  positive=474  predicted_positive=584
+  best_val_loss=0.1280  epochs_without_improvement=3
+[train] chb01 fold 1 epoch 17/50: 177 batches
+[train] chb01 fold 1 epoch 17: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 17: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 17: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 17: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 17: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 17: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 17: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 17: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 17: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 17: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 17: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 17: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 17: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 17: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 17: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 17: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 17: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 17: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 17: 940 windows
+[epoch] chb01 fold 1 17/50  time=25.3s  lr=0.0005
+  [敏感度与误报] train: sensitivity=1.0000  误报数=1  FPR=0.0007  窗口误报/小时=0.0920
+  train: loss=0.0010  accuracy=0.9996  balanced=0.9996
+    precision=0.9993  recall=1.0000  F1=0.9996
+    specificity=0.9993  NPV=1.0000
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1422  FP=1  FN=0  TN=1397
+    samples=2820  positive=1422  predicted_positive=1423
+  [敏感度与误报] validation: sensitivity=0.9852  误报数=115  FPR=0.2468  窗口误报/小时=31.7290
+  validation: loss=0.2617  accuracy=0.8702  balanced=0.8692
+    precision=0.8024  recall=0.9852  F1=0.8845
+    specificity=0.7532  NPV=0.9804
+    AUC-PR=0.9908  AUC-ROC=0.9896
+    TP=467  FP=115  FN=7  TN=351
+    samples=940  positive=474  predicted_positive=582
+  best_val_loss=0.1280  epochs_without_improvement=4
+[train] chb01 fold 1 epoch 18/50: 177 batches
+[train] chb01 fold 1 epoch 18: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 18: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 18: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 18: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 18: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 18: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 18: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 18: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 18: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 18: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 18: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 18: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 18: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 18: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 18: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 18: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 18: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 18: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 18: 940 windows
+[epoch] chb01 fold 1 18/50  time=29.7s  lr=0.0005
+  [敏感度与误报] train: sensitivity=1.0000  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0001  accuracy=1.0000  balanced=1.0000
+    precision=1.0000  recall=1.0000  F1=1.0000
+    specificity=1.0000  NPV=1.0000
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1422  FP=0  FN=0  TN=1398
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.9620  误报数=111  FPR=0.2382  窗口误报/小时=30.6254
+  validation: loss=0.2941  accuracy=0.8628  balanced=0.8619
+    precision=0.8042  recall=0.9620  F1=0.8761
+    specificity=0.7618  NPV=0.9517
+    AUC-PR=0.9858  AUC-ROC=0.9830
+    TP=456  FP=111  FN=18  TN=355
+    samples=940  positive=474  predicted_positive=567
+  best_val_loss=0.1280  epochs_without_improvement=5
+[train] chb01 fold 1 epoch 19/50: 177 batches
+[train] chb01 fold 1 epoch 19: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 19: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 19: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 19: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 19: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 19: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 19: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 19: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 19: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 19: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 19: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 19: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 19: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 19: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 19: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 19: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 19: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 19: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 19: 940 windows
+[epoch] chb01 fold 1 19/50  time=28.5s  lr=0.0005
+  [敏感度与误报] train: sensitivity=1.0000  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0002  accuracy=1.0000  balanced=1.0000
+    precision=1.0000  recall=1.0000  F1=1.0000
+    specificity=1.0000  NPV=1.0000
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1422  FP=0  FN=0  TN=1398
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.9451  误报数=122  FPR=0.2618  窗口误报/小时=33.6603
+  validation: loss=0.7343  accuracy=0.8426  balanced=0.8417
+    precision=0.7860  recall=0.9451  F1=0.8582
+    specificity=0.7382  NPV=0.9297
+    AUC-PR=0.9762  AUC-ROC=0.9709
+    TP=448  FP=122  FN=26  TN=344
+    samples=940  positive=474  predicted_positive=570
+  best_val_loss=0.1280  epochs_without_improvement=6
+[train] chb01 fold 1 epoch 20/50: 177 batches
+[train] chb01 fold 1 epoch 20: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 20: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 20: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 20: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 20: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 20: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 20: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 20: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 20: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 20: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 20: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 20: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 20: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 20: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 20: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 20: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 20: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 20: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 20: 940 windows
+[epoch] chb01 fold 1 20/50  time=28.2s  lr=0.0005
+  [敏感度与误报] train: sensitivity=1.0000  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0001  accuracy=1.0000  balanced=1.0000
+    precision=1.0000  recall=1.0000  F1=1.0000
+    specificity=1.0000  NPV=1.0000
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1422  FP=0  FN=0  TN=1398
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.9473  误报数=12  FPR=0.0258  窗口误报/小时=3.3109
+  validation: loss=0.1232  accuracy=0.9606  balanced=0.9608
+    precision=0.9740  recall=0.9473  F1=0.9604
+    specificity=0.9742  NPV=0.9478
+    AUC-PR=0.9936  AUC-ROC=0.9929
+    TP=449  FP=12  FN=25  TN=454
+    samples=940  positive=474  predicted_positive=461
+  best_val_loss=0.1232  epochs_without_improvement=0
+[train] chb01 fold 1 epoch 21/50: 177 batches
+[train] chb01 fold 1 epoch 21: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 21: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 21: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 21: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 21: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 21: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 21: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 21: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 21: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 21: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 21: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 21: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 21: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 21: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 21: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 21: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 21: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 21: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 21: 940 windows
+[epoch] chb01 fold 1 21/50  time=34.5s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9993  误报数=1  FPR=0.0007  窗口误报/小时=0.0920
+  train: loss=0.0014  accuracy=0.9993  balanced=0.9993
+    precision=0.9993  recall=0.9993  F1=0.9993
+    specificity=0.9993  NPV=0.9993
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1421  FP=1  FN=1  TN=1397
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.9662  误报数=135  FPR=0.2897  窗口误报/小时=37.2471
+  validation: loss=0.6364  accuracy=0.8394  balanced=0.8383
+    precision=0.7723  recall=0.9662  F1=0.8585
+    specificity=0.7103  NPV=0.9539
+    AUC-PR=0.9780  AUC-ROC=0.9730
+    TP=458  FP=135  FN=16  TN=331
+    samples=940  positive=474  predicted_positive=593
+  best_val_loss=0.1232  epochs_without_improvement=1
+[train] chb01 fold 1 epoch 22/50: 177 batches
+[train] chb01 fold 1 epoch 22: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 22: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 22: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 22: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 22: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 22: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 22: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 22: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 22: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 22: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 22: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 22: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 22: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 22: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 22: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 22: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 22: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 22: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 22: 940 windows
+[epoch] chb01 fold 1 22/50  time=62.7s  lr=0.0005
+  [敏感度与误报] train: sensitivity=1.0000  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0000  accuracy=1.0000  balanced=1.0000
+    precision=1.0000  recall=1.0000  F1=1.0000
+    specificity=1.0000  NPV=1.0000
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1422  FP=0  FN=0  TN=1398
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.9135  误报数=104  FPR=0.2232  窗口误报/小时=28.6941
+  validation: loss=0.3966  accuracy=0.8457  balanced=0.8452
+    precision=0.8063  recall=0.9135  F1=0.8566
+    specificity=0.7768  NPV=0.8983
+    AUC-PR=0.9774  AUC-ROC=0.9722
+    TP=433  FP=104  FN=41  TN=362
+    samples=940  positive=474  predicted_positive=537
+  best_val_loss=0.1232  epochs_without_improvement=2
+[train] chb01 fold 1 epoch 23/50: 177 batches
+[train] chb01 fold 1 epoch 23: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 23: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 23: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 23: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 23: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 23: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 23: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 23: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 23: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 23: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 23: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 23: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 23: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 23: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 23: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 23: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 23: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 23: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 23: 940 windows
+[epoch] chb01 fold 1 23/50  time=101.7s  lr=0.0005
+  [敏感度与误报] train: sensitivity=1.0000  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0000  accuracy=1.0000  balanced=1.0000
+    precision=1.0000  recall=1.0000  F1=1.0000
+    specificity=1.0000  NPV=1.0000
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1422  FP=0  FN=0  TN=1398
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.9599  误报数=126  FPR=0.2704  窗口误报/小时=34.7639
+  validation: loss=0.4380  accuracy=0.8457  balanced=0.8448
+    precision=0.7831  recall=0.9599  F1=0.8626
+    specificity=0.7296  NPV=0.9471
+    AUC-PR=0.9855  AUC-ROC=0.9828
+    TP=455  FP=126  FN=19  TN=340
+    samples=940  positive=474  predicted_positive=581
+  best_val_loss=0.1232  epochs_without_improvement=3
+[train] chb01 fold 1 epoch 24/50: 177 batches
+[train] chb01 fold 1 epoch 24: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 24: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 24: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 24: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 24: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 24: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 24: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 24: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 24: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 24: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 24: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 24: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 24: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 24: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 24: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 24: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 24: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 24: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 24: 940 windows
+[epoch] chb01 fold 1 24/50  time=70.5s  lr=0.0005
+  [敏感度与误报] train: sensitivity=1.0000  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0000  accuracy=1.0000  balanced=1.0000
+    precision=1.0000  recall=1.0000  F1=1.0000
+    specificity=1.0000  NPV=1.0000
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1422  FP=0  FN=0  TN=1398
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.9599  误报数=126  FPR=0.2704  窗口误报/小时=34.7639
+  validation: loss=0.4371  accuracy=0.8457  balanced=0.8448
+    precision=0.7831  recall=0.9599  F1=0.8626
+    specificity=0.7296  NPV=0.9471
+    AUC-PR=0.9854  AUC-ROC=0.9826
+    TP=455  FP=126  FN=19  TN=340
+    samples=940  positive=474  predicted_positive=581
+  best_val_loss=0.1232  epochs_without_improvement=4
+[train] chb01 fold 1 epoch 25/50: 177 batches
+[train] chb01 fold 1 epoch 25: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 25: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 25: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 25: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 25: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 25: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 25: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 25: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 25: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 25: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 25: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 25: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 25: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 25: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 25: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 25: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 25: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 25: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 25: 940 windows
+[epoch] chb01 fold 1 25/50  time=75.1s  lr=0.0005
+  [敏感度与误报] train: sensitivity=1.0000  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0000  accuracy=1.0000  balanced=1.0000
+    precision=1.0000  recall=1.0000  F1=1.0000
+    specificity=1.0000  NPV=1.0000
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1422  FP=0  FN=0  TN=1398
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.9599  误报数=126  FPR=0.2704  窗口误报/小时=34.7639
+  validation: loss=0.4385  accuracy=0.8457  balanced=0.8448
+    precision=0.7831  recall=0.9599  F1=0.8626
+    specificity=0.7296  NPV=0.9471
+    AUC-PR=0.9852  AUC-ROC=0.9825
+    TP=455  FP=126  FN=19  TN=340
+    samples=940  positive=474  predicted_positive=581
+  best_val_loss=0.1232  epochs_without_improvement=5
+[train] chb01 fold 1 epoch 26/50: 177 batches
+[train] chb01 fold 1 epoch 26: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 26: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 26: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 26: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 26: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 26: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 26: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 26: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 26: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 26: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 26: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 26: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 26: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 26: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 26: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 26: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 26: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 26: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 26: 940 windows
+[epoch] chb01 fold 1 26/50  time=76.3s  lr=0.0005
+  [敏感度与误报] train: sensitivity=1.0000  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0000  accuracy=1.0000  balanced=1.0000
+    precision=1.0000  recall=1.0000  F1=1.0000
+    specificity=1.0000  NPV=1.0000
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1422  FP=0  FN=0  TN=1398
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.9599  误报数=125  FPR=0.2682  窗口误报/小时=34.4880
+  validation: loss=0.4412  accuracy=0.8468  balanced=0.8458
+    precision=0.7845  recall=0.9599  F1=0.8634
+    specificity=0.7318  NPV=0.9472
+    AUC-PR=0.9852  AUC-ROC=0.9824
+    TP=455  FP=125  FN=19  TN=341
+    samples=940  positive=474  predicted_positive=580
+  best_val_loss=0.1232  epochs_without_improvement=6
+[train] chb01 fold 1 epoch 27/50: 177 batches
+[train] chb01 fold 1 epoch 27: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 27: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 27: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 27: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 27: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 27: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 27: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 27: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 27: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 27: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 27: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 27: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 27: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 27: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 27: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 27: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 27: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 27: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 27: 940 windows
+[epoch] chb01 fold 1 27/50  time=61.7s  lr=0.0005
+  [敏感度与误报] train: sensitivity=1.0000  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0000  accuracy=1.0000  balanced=1.0000
+    precision=1.0000  recall=1.0000  F1=1.0000
+    specificity=1.0000  NPV=1.0000
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1422  FP=0  FN=0  TN=1398
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.9599  误报数=124  FPR=0.2661  窗口误报/小时=34.2121
+  validation: loss=0.4438  accuracy=0.8479  balanced=0.8469
+    precision=0.7858  recall=0.9599  F1=0.8642
+    specificity=0.7339  NPV=0.9474
+    AUC-PR=0.9850  AUC-ROC=0.9823
+    TP=455  FP=124  FN=19  TN=342
+    samples=940  positive=474  predicted_positive=579
+  best_val_loss=0.1232  epochs_without_improvement=7
+[train] chb01 fold 1 epoch 28/50: 177 batches
+[train] chb01 fold 1 epoch 28: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 28: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 28: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 28: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 28: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 28: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 28: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 28: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 28: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 28: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 28: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 28: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 28: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 28: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 28: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 28: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 28: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 28: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 28: 940 windows
+[epoch] chb01 fold 1 28/50  time=73.3s  lr=0.0005
+  [敏感度与误报] train: sensitivity=1.0000  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0000  accuracy=1.0000  balanced=1.0000
+    precision=1.0000  recall=1.0000  F1=1.0000
+    specificity=1.0000  NPV=1.0000
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1422  FP=0  FN=0  TN=1398
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.9599  误报数=124  FPR=0.2661  窗口误报/小时=34.2121
+  validation: loss=0.4456  accuracy=0.8479  balanced=0.8469
+    precision=0.7858  recall=0.9599  F1=0.8642
+    specificity=0.7339  NPV=0.9474
+    AUC-PR=0.9849  AUC-ROC=0.9821
+    TP=455  FP=124  FN=19  TN=342
+    samples=940  positive=474  predicted_positive=579
+  best_val_loss=0.1232  epochs_without_improvement=8
+[train] chb01 fold 1 epoch 29/50: 177 batches
+[train] chb01 fold 1 epoch 29: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 29: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 29: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 29: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 29: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 29: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 29: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 29: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 29: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 29: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 29: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 29: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 29: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 29: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 29: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 29: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 29: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 29: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 29: 940 windows
+[epoch] chb01 fold 1 29/50  time=64.7s  lr=0.0005
+  [敏感度与误报] train: sensitivity=1.0000  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0000  accuracy=1.0000  balanced=1.0000
+    precision=1.0000  recall=1.0000  F1=1.0000
+    specificity=1.0000  NPV=1.0000
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1422  FP=0  FN=0  TN=1398
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.9641  误报数=124  FPR=0.2661  窗口误报/小时=34.2121
+  validation: loss=0.4484  accuracy=0.8500  balanced=0.8490
+    precision=0.7866  recall=0.9641  F1=0.8664
+    specificity=0.7339  NPV=0.9526
+    AUC-PR=0.9849  AUC-ROC=0.9821
+    TP=457  FP=124  FN=17  TN=342
+    samples=940  positive=474  predicted_positive=581
+  best_val_loss=0.1232  epochs_without_improvement=9
+[train] chb01 fold 1 epoch 30/50: 177 batches
+[train] chb01 fold 1 epoch 30: batch 10/177, samples=160
+[train] chb01 fold 1 epoch 30: batch 20/177, samples=320
+[train] chb01 fold 1 epoch 30: batch 30/177, samples=480
+[train] chb01 fold 1 epoch 30: batch 40/177, samples=640
+[train] chb01 fold 1 epoch 30: batch 50/177, samples=800
+[train] chb01 fold 1 epoch 30: batch 60/177, samples=960
+[train] chb01 fold 1 epoch 30: batch 70/177, samples=1120
+[train] chb01 fold 1 epoch 30: batch 80/177, samples=1280
+[train] chb01 fold 1 epoch 30: batch 90/177, samples=1440
+[train] chb01 fold 1 epoch 30: batch 100/177, samples=1600
+[train] chb01 fold 1 epoch 30: batch 110/177, samples=1760
+[train] chb01 fold 1 epoch 30: batch 120/177, samples=1920
+[train] chb01 fold 1 epoch 30: batch 130/177, samples=2080
+[train] chb01 fold 1 epoch 30: batch 140/177, samples=2240
+[train] chb01 fold 1 epoch 30: batch 150/177, samples=2400
+[train] chb01 fold 1 epoch 30: batch 160/177, samples=2560
+[train] chb01 fold 1 epoch 30: batch 170/177, samples=2720
+[train] chb01 fold 1 epoch 30: batch 177/177, samples=2820
+[validation] chb01 fold 1 epoch 30: 940 windows
+[epoch] chb01 fold 1 30/50  time=84.5s  lr=0.0005
+  [敏感度与误报] train: sensitivity=1.0000  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0000  accuracy=1.0000  balanced=1.0000
+    precision=1.0000  recall=1.0000  F1=1.0000
+    specificity=1.0000  NPV=1.0000
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1422  FP=0  FN=0  TN=1398
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.9641  误报数=124  FPR=0.2661  窗口误报/小时=34.2121
+  validation: loss=0.4515  accuracy=0.8500  balanced=0.8490
+    precision=0.7866  recall=0.9641  F1=0.8664
+    specificity=0.7339  NPV=0.9526
+    AUC-PR=0.9848  AUC-ROC=0.9820
+    TP=457  FP=124  FN=17  TN=342
+    samples=940  positive=474  predicted_positive=581
+  best_val_loss=0.1232  epochs_without_improvement=10
+[test] chb01 fold 1: evaluating 375 windows
+[cache] chb01/chb01_03.edf onset=2996: reading 30-minute EDF segment
+[cache] chb01/chb01_03.edf onset=2996: 100/316 windows
+[cache] chb01/chb01_03.edf onset=2996: 200/316 windows
+[cache] chb01/chb01_03.edf onset=2996: 300/316 windows
+[cache] chb01/chb01_03.edf onset=2996: 316/316 windows
+[cache] /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache/chb01/chb01_03_onset2996_method_snn.npz: compressing 316 windows
+[cache] ready: /media/zhaozihao/KODAK/xylo/提前30分钟预测/CNN仿照_SNN独立代码/data/method_snn_cache/chb01/chb01_03_onset2996_method_snn.npz
+[test metrics] chb01 fold 1: {"auc_pr": 1.0, "auc_roc": 1.0, "f1": 0.8533333333333333, "precision": 0.7441860465116279, "recall": 1.0, "tp": 64, "fp": 22, "fn": 0, "tn": 289, "average_precision": 1.0, "samples": 375, "positive": 64, "negative": 311, "threshold": 0.5, "accuracy": 0.9413333333333334, "specificity": 0.9292604501607717, "negative_predictive_value": 1.0, "balanced_accuracy": 0.9646302250803859, "positive_samples": 64, "predicted_positive": 86, "sensitivity": 1.0, "false_positives": 22, "false_positive_rate": 0.0707395498392283, "negative_hours": 2.418888888888889, "window_false_positives_per_hour": 9.095084979329352}
+[fold] chb01 cv 2: train=2820 validation=940 test=375 events=1/1/1
+[train] chb01 fold 2 epoch 1/50: 177 batches
+[train] chb01 fold 2 epoch 1: batch 10/177, samples=160
+[train] chb01 fold 2 epoch 1: batch 20/177, samples=320
+[train] chb01 fold 2 epoch 1: batch 30/177, samples=480
+[train] chb01 fold 2 epoch 1: batch 40/177, samples=640
+[train] chb01 fold 2 epoch 1: batch 50/177, samples=800
+[train] chb01 fold 2 epoch 1: batch 60/177, samples=960
+[train] chb01 fold 2 epoch 1: batch 70/177, samples=1120
+[train] chb01 fold 2 epoch 1: batch 80/177, samples=1280
+[train] chb01 fold 2 epoch 1: batch 90/177, samples=1440
+[train] chb01 fold 2 epoch 1: batch 100/177, samples=1600
+[train] chb01 fold 2 epoch 1: batch 110/177, samples=1760
+[train] chb01 fold 2 epoch 1: batch 120/177, samples=1920
+[train] chb01 fold 2 epoch 1: batch 130/177, samples=2080
+[train] chb01 fold 2 epoch 1: batch 140/177, samples=2240
+[train] chb01 fold 2 epoch 1: batch 150/177, samples=2400
+[train] chb01 fold 2 epoch 1: batch 160/177, samples=2560
+[train] chb01 fold 2 epoch 1: batch 170/177, samples=2720
+[train] chb01 fold 2 epoch 1: batch 177/177, samples=2820
+[validation] chb01 fold 2 epoch 1: 940 windows
+[epoch] chb01 fold 2 1/50  time=73.5s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9325  误报数=61  FPR=0.0436  窗口误报/小时=5.6101
+  train: loss=0.1408  accuracy=0.9443  balanced=0.9444
+    precision=0.9560  recall=0.9325  F1=0.9441
+    specificity=0.9564  NPV=0.9330
+    AUC-PR=0.9899  AUC-ROC=0.9877
+    TP=1326  FP=61  FN=96  TN=1337
+    samples=2820  positive=1422  predicted_positive=1387
+  [敏感度与误报] validation: sensitivity=0.6181  误报数=2  FPR=0.0043  窗口误报/小时=0.5518
+  validation: loss=0.7321  accuracy=0.8053  balanced=0.8069
+    precision=0.9932  recall=0.6181  F1=0.7620
+    specificity=0.9957  NPV=0.7194
+    AUC-PR=0.9404  AUC-ROC=0.9239
+    TP=293  FP=2  FN=181  TN=464
+    samples=940  positive=474  predicted_positive=295
+  best_val_loss=0.7321  epochs_without_improvement=0
+[train] chb01 fold 2 epoch 2/50: 177 batches
+[train] chb01 fold 2 epoch 2: batch 10/177, samples=160
+[train] chb01 fold 2 epoch 2: batch 20/177, samples=320
+[train] chb01 fold 2 epoch 2: batch 30/177, samples=480
+[train] chb01 fold 2 epoch 2: batch 40/177, samples=640
+[train] chb01 fold 2 epoch 2: batch 50/177, samples=800
+[train] chb01 fold 2 epoch 2: batch 60/177, samples=960
+[train] chb01 fold 2 epoch 2: batch 70/177, samples=1120
+[train] chb01 fold 2 epoch 2: batch 80/177, samples=1280
+[train] chb01 fold 2 epoch 2: batch 90/177, samples=1440
+[train] chb01 fold 2 epoch 2: batch 100/177, samples=1600
+[train] chb01 fold 2 epoch 2: batch 110/177, samples=1760
+[train] chb01 fold 2 epoch 2: batch 120/177, samples=1920
+[train] chb01 fold 2 epoch 2: batch 130/177, samples=2080
+[train] chb01 fold 2 epoch 2: batch 140/177, samples=2240
+[train] chb01 fold 2 epoch 2: batch 150/177, samples=2400
+[train] chb01 fold 2 epoch 2: batch 160/177, samples=2560
+[train] chb01 fold 2 epoch 2: batch 170/177, samples=2720
+[train] chb01 fold 2 epoch 2: batch 177/177, samples=2820
+[validation] chb01 fold 2 epoch 2: 940 windows
+[epoch] chb01 fold 2 2/50  time=71.6s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9965  误报数=2  FPR=0.0014  窗口误报/小时=0.1839
+  train: loss=0.0103  accuracy=0.9975  balanced=0.9975
+    precision=0.9986  recall=0.9965  F1=0.9975
+    specificity=0.9986  NPV=0.9964
+    AUC-PR=0.9996  AUC-ROC=0.9993
+    TP=1417  FP=2  FN=5  TN=1396
+    samples=2820  positive=1422  predicted_positive=1419
+  [敏感度与误报] validation: sensitivity=0.6857  误报数=20  FPR=0.0429  窗口误报/小时=5.5181
+  validation: loss=0.7183  accuracy=0.8202  balanced=0.8214
+    precision=0.9420  recall=0.6857  F1=0.7937
+    specificity=0.9571  NPV=0.7496
+    AUC-PR=0.9254  AUC-ROC=0.9085
+    TP=325  FP=20  FN=149  TN=446
+    samples=940  positive=474  predicted_positive=345
+  best_val_loss=0.7183  epochs_without_improvement=0
+[train] chb01 fold 2 epoch 3/50: 177 batches
+[train] chb01 fold 2 epoch 3: batch 10/177, samples=160
+[train] chb01 fold 2 epoch 3: batch 20/177, samples=320
+[train] chb01 fold 2 epoch 3: batch 30/177, samples=480
+[train] chb01 fold 2 epoch 3: batch 40/177, samples=640
+[train] chb01 fold 2 epoch 3: batch 50/177, samples=800
+[train] chb01 fold 2 epoch 3: batch 60/177, samples=960
+[train] chb01 fold 2 epoch 3: batch 70/177, samples=1120
+[train] chb01 fold 2 epoch 3: batch 80/177, samples=1280
+[train] chb01 fold 2 epoch 3: batch 90/177, samples=1440
+[train] chb01 fold 2 epoch 3: batch 100/177, samples=1600
+[train] chb01 fold 2 epoch 3: batch 110/177, samples=1760
+[train] chb01 fold 2 epoch 3: batch 120/177, samples=1920
+[train] chb01 fold 2 epoch 3: batch 130/177, samples=2080
+[train] chb01 fold 2 epoch 3: batch 140/177, samples=2240
+[train] chb01 fold 2 epoch 3: batch 150/177, samples=2400
+[train] chb01 fold 2 epoch 3: batch 160/177, samples=2560
+[train] chb01 fold 2 epoch 3: batch 170/177, samples=2720
+[train] chb01 fold 2 epoch 3: batch 177/177, samples=2820
+[validation] chb01 fold 2 epoch 3: 940 windows
+[epoch] chb01 fold 2 3/50  time=58.8s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9986  误报数=3  FPR=0.0021  窗口误报/小时=0.2759
+  train: loss=0.0076  accuracy=0.9982  balanced=0.9982
+    precision=0.9979  recall=0.9986  F1=0.9982
+    specificity=0.9979  NPV=0.9986
+    AUC-PR=0.9999  AUC-ROC=0.9999
+    TP=1420  FP=3  FN=2  TN=1395
+    samples=2820  positive=1422  predicted_positive=1423
+  [敏感度与误报] validation: sensitivity=0.6097  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  validation: loss=1.0225  accuracy=0.8032  balanced=0.8049
+    precision=1.0000  recall=0.6097  F1=0.7575
+    specificity=1.0000  NPV=0.7158
+    AUC-PR=0.9325  AUC-ROC=0.9179
+    TP=289  FP=0  FN=185  TN=466
+    samples=940  positive=474  predicted_positive=289
+  best_val_loss=0.7183  epochs_without_improvement=1
+[train] chb01 fold 2 epoch 4/50: 177 batches
+[train] chb01 fold 2 epoch 4: batch 10/177, samples=160
+[train] chb01 fold 2 epoch 4: batch 20/177, samples=320
+[train] chb01 fold 2 epoch 4: batch 30/177, samples=480
+[train] chb01 fold 2 epoch 4: batch 40/177, samples=640
+[train] chb01 fold 2 epoch 4: batch 50/177, samples=800
+[train] chb01 fold 2 epoch 4: batch 60/177, samples=960
+[train] chb01 fold 2 epoch 4: batch 70/177, samples=1120
+[train] chb01 fold 2 epoch 4: batch 80/177, samples=1280
+[train] chb01 fold 2 epoch 4: batch 90/177, samples=1440
+[train] chb01 fold 2 epoch 4: batch 100/177, samples=1600
+[train] chb01 fold 2 epoch 4: batch 110/177, samples=1760
+[train] chb01 fold 2 epoch 4: batch 120/177, samples=1920
+[train] chb01 fold 2 epoch 4: batch 130/177, samples=2080
+[train] chb01 fold 2 epoch 4: batch 140/177, samples=2240
+[train] chb01 fold 2 epoch 4: batch 150/177, samples=2400
+[train] chb01 fold 2 epoch 4: batch 160/177, samples=2560
+[train] chb01 fold 2 epoch 4: batch 170/177, samples=2720
+[train] chb01 fold 2 epoch 4: batch 177/177, samples=2820
+[validation] chb01 fold 2 epoch 4: 940 windows
+[epoch] chb01 fold 2 4/50  time=67.0s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9986  误报数=2  FPR=0.0014  窗口误报/小时=0.1839
+  train: loss=0.0066  accuracy=0.9986  balanced=0.9986
+    precision=0.9986  recall=0.9986  F1=0.9986
+    specificity=0.9986  NPV=0.9986
+    AUC-PR=0.9997  AUC-ROC=0.9996
+    TP=1420  FP=2  FN=2  TN=1396
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.6540  误报数=5  FPR=0.0107  窗口误报/小时=1.3795
+  validation: loss=0.8712  accuracy=0.8202  balanced=0.8216
+    precision=0.9841  recall=0.6540  F1=0.7858
+    specificity=0.9893  NPV=0.7376
+    AUC-PR=0.9353  AUC-ROC=0.9212
+    TP=310  FP=5  FN=164  TN=461
+    samples=940  positive=474  predicted_positive=315
+  best_val_loss=0.7183  epochs_without_improvement=2
+[train] chb01 fold 2 epoch 5/50: 177 batches
+[train] chb01 fold 2 epoch 5: batch 10/177, samples=160
+[train] chb01 fold 2 epoch 5: batch 20/177, samples=320
+[train] chb01 fold 2 epoch 5: batch 30/177, samples=480
+[train] chb01 fold 2 epoch 5: batch 40/177, samples=640
+[train] chb01 fold 2 epoch 5: batch 50/177, samples=800
+[train] chb01 fold 2 epoch 5: batch 60/177, samples=960
+[train] chb01 fold 2 epoch 5: batch 70/177, samples=1120
+[train] chb01 fold 2 epoch 5: batch 80/177, samples=1280
+[train] chb01 fold 2 epoch 5: batch 90/177, samples=1440
+[train] chb01 fold 2 epoch 5: batch 100/177, samples=1600
+[train] chb01 fold 2 epoch 5: batch 110/177, samples=1760
+[train] chb01 fold 2 epoch 5: batch 120/177, samples=1920
+[train] chb01 fold 2 epoch 5: batch 130/177, samples=2080
+[train] chb01 fold 2 epoch 5: batch 140/177, samples=2240
+[train] chb01 fold 2 epoch 5: batch 150/177, samples=2400
+[train] chb01 fold 2 epoch 5: batch 160/177, samples=2560
+[train] chb01 fold 2 epoch 5: batch 170/177, samples=2720
+[train] chb01 fold 2 epoch 5: batch 177/177, samples=2820
+[validation] chb01 fold 2 epoch 5: 940 windows
+[epoch] chb01 fold 2 5/50  time=62.7s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9986  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0065  accuracy=0.9993  balanced=0.9993
+    precision=1.0000  recall=0.9986  F1=0.9993
+    specificity=1.0000  NPV=0.9986
+    AUC-PR=0.9994  AUC-ROC=0.9990
+    TP=1420  FP=0  FN=2  TN=1398
+    samples=2820  positive=1422  predicted_positive=1420
+  [敏感度与误报] validation: sensitivity=0.6371  误报数=1  FPR=0.0021  窗口误报/小时=0.2759
+  validation: loss=0.8831  accuracy=0.8160  balanced=0.8175
+    precision=0.9967  recall=0.6371  F1=0.7773
+    specificity=0.9979  NPV=0.7300
+    AUC-PR=0.9268  AUC-ROC=0.9141
+    TP=302  FP=1  FN=172  TN=465
+    samples=940  positive=474  predicted_positive=303
+  best_val_loss=0.7183  epochs_without_improvement=3
+[train] chb01 fold 2 epoch 6/50: 177 batches
+[train] chb01 fold 2 epoch 6: batch 10/177, samples=160
+[train] chb01 fold 2 epoch 6: batch 20/177, samples=320
+[train] chb01 fold 2 epoch 6: batch 30/177, samples=480
+[train] chb01 fold 2 epoch 6: batch 40/177, samples=640
+[train] chb01 fold 2 epoch 6: batch 50/177, samples=800
+[train] chb01 fold 2 epoch 6: batch 60/177, samples=960
+[train] chb01 fold 2 epoch 6: batch 70/177, samples=1120
+[train] chb01 fold 2 epoch 6: batch 80/177, samples=1280
+[train] chb01 fold 2 epoch 6: batch 90/177, samples=1440
+[train] chb01 fold 2 epoch 6: batch 100/177, samples=1600
+[train] chb01 fold 2 epoch 6: batch 110/177, samples=1760
+[train] chb01 fold 2 epoch 6: batch 120/177, samples=1920
+[train] chb01 fold 2 epoch 6: batch 130/177, samples=2080
+[train] chb01 fold 2 epoch 6: batch 140/177, samples=2240
+[train] chb01 fold 2 epoch 6: batch 150/177, samples=2400
+[train] chb01 fold 2 epoch 6: batch 160/177, samples=2560
+[train] chb01 fold 2 epoch 6: batch 170/177, samples=2720
+[train] chb01 fold 2 epoch 6: batch 177/177, samples=2820
+[validation] chb01 fold 2 epoch 6: 940 windows
+[epoch] chb01 fold 2 6/50  time=64.5s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9986  误报数=1  FPR=0.0007  窗口误报/小时=0.0920
+  train: loss=0.0063  accuracy=0.9989  balanced=0.9989
+    precision=0.9993  recall=0.9986  F1=0.9989
+    specificity=0.9993  NPV=0.9986
+    AUC-PR=1.0000  AUC-ROC=0.9999
+    TP=1420  FP=1  FN=2  TN=1397
+    samples=2820  positive=1422  predicted_positive=1421
+  [敏感度与误报] validation: sensitivity=0.7975  误报数=113  FPR=0.2425  窗口误报/小时=31.1772
+  validation: loss=0.6475  accuracy=0.7777  balanced=0.7775
+    precision=0.7699  recall=0.7975  F1=0.7834
+    specificity=0.7575  NPV=0.7862
+    AUC-PR=0.9273  AUC-ROC=0.9169
+    TP=378  FP=113  FN=96  TN=353
+    samples=940  positive=474  predicted_positive=491
+  best_val_loss=0.6475  epochs_without_improvement=0
+[train] chb01 fold 2 epoch 7/50: 177 batches
+[train] chb01 fold 2 epoch 7: batch 10/177, samples=160
+[train] chb01 fold 2 epoch 7: batch 20/177, samples=320
+[train] chb01 fold 2 epoch 7: batch 30/177, samples=480
+[train] chb01 fold 2 epoch 7: batch 40/177, samples=640
+[train] chb01 fold 2 epoch 7: batch 50/177, samples=800
+[train] chb01 fold 2 epoch 7: batch 60/177, samples=960
+[train] chb01 fold 2 epoch 7: batch 70/177, samples=1120
+[train] chb01 fold 2 epoch 7: batch 80/177, samples=1280
+[train] chb01 fold 2 epoch 7: batch 90/177, samples=1440
+[train] chb01 fold 2 epoch 7: batch 100/177, samples=1600
+[train] chb01 fold 2 epoch 7: batch 110/177, samples=1760
+[train] chb01 fold 2 epoch 7: batch 120/177, samples=1920
+[train] chb01 fold 2 epoch 7: batch 130/177, samples=2080
+[train] chb01 fold 2 epoch 7: batch 140/177, samples=2240
+[train] chb01 fold 2 epoch 7: batch 150/177, samples=2400
+[train] chb01 fold 2 epoch 7: batch 160/177, samples=2560
+[train] chb01 fold 2 epoch 7: batch 170/177, samples=2720
+[train] chb01 fold 2 epoch 7: batch 177/177, samples=2820
+[validation] chb01 fold 2 epoch 7: 940 windows
+[epoch] chb01 fold 2 7/50  time=71.0s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9986  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0043  accuracy=0.9993  balanced=0.9993
+    precision=1.0000  recall=0.9986  F1=0.9993
+    specificity=1.0000  NPV=0.9986
+    AUC-PR=1.0000  AUC-ROC=0.9999
+    TP=1420  FP=0  FN=2  TN=1398
+    samples=2820  positive=1422  predicted_positive=1420
+  [敏感度与误报] validation: sensitivity=0.6983  误报数=7  FPR=0.0150  窗口误报/小时=1.9313
+  validation: loss=0.5733  accuracy=0.8404  balanced=0.8416
+    precision=0.9793  recall=0.6983  F1=0.8153
+    specificity=0.9850  NPV=0.7625
+    AUC-PR=0.9598  AUC-ROC=0.9544
+    TP=331  FP=7  FN=143  TN=459
+    samples=940  positive=474  predicted_positive=338
+  best_val_loss=0.5733  epochs_without_improvement=0
+[train] chb01 fold 2 epoch 8/50: 177 batches
+[train] chb01 fold 2 epoch 8: batch 10/177, samples=160
+[train] chb01 fold 2 epoch 8: batch 20/177, samples=320
+[train] chb01 fold 2 epoch 8: batch 30/177, samples=480
+[train] chb01 fold 2 epoch 8: batch 40/177, samples=640
+[train] chb01 fold 2 epoch 8: batch 50/177, samples=800
+[train] chb01 fold 2 epoch 8: batch 60/177, samples=960
+[train] chb01 fold 2 epoch 8: batch 70/177, samples=1120
+[train] chb01 fold 2 epoch 8: batch 80/177, samples=1280
+[train] chb01 fold 2 epoch 8: batch 90/177, samples=1440
+[train] chb01 fold 2 epoch 8: batch 100/177, samples=1600
+[train] chb01 fold 2 epoch 8: batch 110/177, samples=1760
+[train] chb01 fold 2 epoch 8: batch 120/177, samples=1920
+[train] chb01 fold 2 epoch 8: batch 130/177, samples=2080
+[train] chb01 fold 2 epoch 8: batch 140/177, samples=2240
+[train] chb01 fold 2 epoch 8: batch 150/177, samples=2400
+[train] chb01 fold 2 epoch 8: batch 160/177, samples=2560
+[train] chb01 fold 2 epoch 8: batch 170/177, samples=2720
+[train] chb01 fold 2 epoch 8: batch 177/177, samples=2820
+[validation] chb01 fold 2 epoch 8: 940 windows
+[epoch] chb01 fold 2 8/50  time=72.7s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9986  误报数=2  FPR=0.0014  窗口误报/小时=0.1839
+  train: loss=0.0045  accuracy=0.9986  balanced=0.9986
+    precision=0.9986  recall=0.9986  F1=0.9986
+    specificity=0.9986  NPV=0.9986
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1420  FP=2  FN=2  TN=1396
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.7764  误报数=35  FPR=0.0751  窗口误报/小时=9.6567
+  validation: loss=0.5941  accuracy=0.8500  balanced=0.8506
+    precision=0.9132  recall=0.7764  F1=0.8392
+    specificity=0.9249  NPV=0.8026
+    AUC-PR=0.9508  AUC-ROC=0.9406
+    TP=368  FP=35  FN=106  TN=431
+    samples=940  positive=474  predicted_positive=403
+  best_val_loss=0.5733  epochs_without_improvement=1
+[train] chb01 fold 2 epoch 9/50: 177 batches
+[train] chb01 fold 2 epoch 9: batch 10/177, samples=160
+[train] chb01 fold 2 epoch 9: batch 20/177, samples=320
+[train] chb01 fold 2 epoch 9: batch 30/177, samples=480
+[train] chb01 fold 2 epoch 9: batch 40/177, samples=640
+[train] chb01 fold 2 epoch 9: batch 50/177, samples=800
+[train] chb01 fold 2 epoch 9: batch 60/177, samples=960
+[train] chb01 fold 2 epoch 9: batch 70/177, samples=1120
+[train] chb01 fold 2 epoch 9: batch 80/177, samples=1280
+[train] chb01 fold 2 epoch 9: batch 90/177, samples=1440
+[train] chb01 fold 2 epoch 9: batch 100/177, samples=1600
+[train] chb01 fold 2 epoch 9: batch 110/177, samples=1760
+[train] chb01 fold 2 epoch 9: batch 120/177, samples=1920
+[train] chb01 fold 2 epoch 9: batch 130/177, samples=2080
+[train] chb01 fold 2 epoch 9: batch 140/177, samples=2240
+[train] chb01 fold 2 epoch 9: batch 150/177, samples=2400
+[train] chb01 fold 2 epoch 9: batch 160/177, samples=2560
+[train] chb01 fold 2 epoch 9: batch 170/177, samples=2720
+[train] chb01 fold 2 epoch 9: batch 177/177, samples=2820
+[validation] chb01 fold 2 epoch 9: 940 windows
+[epoch] chb01 fold 2 9/50  time=63.4s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9986  误报数=2  FPR=0.0014  窗口误报/小时=0.1839
+  train: loss=0.0037  accuracy=0.9986  balanced=0.9986
+    precision=0.9986  recall=0.9986  F1=0.9986
+    specificity=0.9986  NPV=0.9986
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1420  FP=2  FN=2  TN=1396
+    samples=2820  positive=1422  predicted_positive=1422
+  [敏感度与误报] validation: sensitivity=0.7363  误报数=35  FPR=0.0751  窗口误报/小时=9.6567
+  validation: loss=0.6593  accuracy=0.8298  balanced=0.8306
+    precision=0.9089  recall=0.7363  F1=0.8135
+    specificity=0.9249  NPV=0.7752
+    AUC-PR=0.9396  AUC-ROC=0.9307
+    TP=349  FP=35  FN=125  TN=431
+    samples=940  positive=474  predicted_positive=384
+  best_val_loss=0.5733  epochs_without_improvement=2
+[train] chb01 fold 2 epoch 10/50: 177 batches
+[train] chb01 fold 2 epoch 10: batch 10/177, samples=160
+[train] chb01 fold 2 epoch 10: batch 20/177, samples=320
+[train] chb01 fold 2 epoch 10: batch 30/177, samples=480
+[train] chb01 fold 2 epoch 10: batch 40/177, samples=640
+[train] chb01 fold 2 epoch 10: batch 50/177, samples=800
+[train] chb01 fold 2 epoch 10: batch 60/177, samples=960
+[train] chb01 fold 2 epoch 10: batch 70/177, samples=1120
+[train] chb01 fold 2 epoch 10: batch 80/177, samples=1280
+[train] chb01 fold 2 epoch 10: batch 90/177, samples=1440
+[train] chb01 fold 2 epoch 10: batch 100/177, samples=1600
+[train] chb01 fold 2 epoch 10: batch 110/177, samples=1760
+[train] chb01 fold 2 epoch 10: batch 120/177, samples=1920
+[train] chb01 fold 2 epoch 10: batch 130/177, samples=2080
+[train] chb01 fold 2 epoch 10: batch 140/177, samples=2240
+[train] chb01 fold 2 epoch 10: batch 150/177, samples=2400
+[train] chb01 fold 2 epoch 10: batch 160/177, samples=2560
+[train] chb01 fold 2 epoch 10: batch 170/177, samples=2720
+[train] chb01 fold 2 epoch 10: batch 177/177, samples=2820
+[validation] chb01 fold 2 epoch 10: 940 windows
+[epoch] chb01 fold 2 10/50  time=72.8s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9979  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0049  accuracy=0.9989  balanced=0.9989
+    precision=1.0000  recall=0.9979  F1=0.9989
+    specificity=1.0000  NPV=0.9979
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1419  FP=0  FN=3  TN=1398
+    samples=2820  positive=1422  predicted_positive=1419
+  [敏感度与误报] validation: sensitivity=0.8797  误报数=125  FPR=0.2682  窗口误报/小时=34.4880
+  validation: loss=0.4692  accuracy=0.8064  balanced=0.8058
+    precision=0.7694  recall=0.8797  F1=0.8209
+    specificity=0.7318  NPV=0.8568
+    AUC-PR=0.9474  AUC-ROC=0.9392
+    TP=417  FP=125  FN=57  TN=341
+    samples=940  positive=474  predicted_positive=542
+  best_val_loss=0.4692  epochs_without_improvement=0
+[train] chb01 fold 2 epoch 11/50: 177 batches
+[train] chb01 fold 2 epoch 11: batch 10/177, samples=160
+[train] chb01 fold 2 epoch 11: batch 20/177, samples=320
+[train] chb01 fold 2 epoch 11: batch 30/177, samples=480
+[train] chb01 fold 2 epoch 11: batch 40/177, samples=640
+[train] chb01 fold 2 epoch 11: batch 50/177, samples=800
+[train] chb01 fold 2 epoch 11: batch 60/177, samples=960
+[train] chb01 fold 2 epoch 11: batch 70/177, samples=1120
+[train] chb01 fold 2 epoch 11: batch 80/177, samples=1280
+[train] chb01 fold 2 epoch 11: batch 90/177, samples=1440
+[train] chb01 fold 2 epoch 11: batch 100/177, samples=1600
+[train] chb01 fold 2 epoch 11: batch 110/177, samples=1760
+[train] chb01 fold 2 epoch 11: batch 120/177, samples=1920
+[train] chb01 fold 2 epoch 11: batch 130/177, samples=2080
+[train] chb01 fold 2 epoch 11: batch 140/177, samples=2240
+[train] chb01 fold 2 epoch 11: batch 150/177, samples=2400
+[train] chb01 fold 2 epoch 11: batch 160/177, samples=2560
+[train] chb01 fold 2 epoch 11: batch 170/177, samples=2720
+[train] chb01 fold 2 epoch 11: batch 177/177, samples=2820
+[validation] chb01 fold 2 epoch 11: 940 windows
+[epoch] chb01 fold 2 11/50  time=61.1s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9986  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0042  accuracy=0.9993  balanced=0.9993
+    precision=1.0000  recall=0.9986  F1=0.9993
+    specificity=1.0000  NPV=0.9986
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1420  FP=0  FN=2  TN=1398
+    samples=2820  positive=1422  predicted_positive=1420
+  [敏感度与误报] validation: sensitivity=0.7595  误报数=38  FPR=0.0815  窗口误报/小时=10.4844
+  validation: loss=0.5847  accuracy=0.8383  balanced=0.8390
+    precision=0.9045  recall=0.7595  F1=0.8257
+    specificity=0.9185  NPV=0.7897
+    AUC-PR=0.9457  AUC-ROC=0.9370
+    TP=360  FP=38  FN=114  TN=428
+    samples=940  positive=474  predicted_positive=398
+  best_val_loss=0.4692  epochs_without_improvement=1
+[train] chb01 fold 2 epoch 12/50: 177 batches
+[train] chb01 fold 2 epoch 12: batch 10/177, samples=160
+[train] chb01 fold 2 epoch 12: batch 20/177, samples=320
+[train] chb01 fold 2 epoch 12: batch 30/177, samples=480
+[train] chb01 fold 2 epoch 12: batch 40/177, samples=640
+[train] chb01 fold 2 epoch 12: batch 50/177, samples=800
+[train] chb01 fold 2 epoch 12: batch 60/177, samples=960
+[train] chb01 fold 2 epoch 12: batch 70/177, samples=1120
+[train] chb01 fold 2 epoch 12: batch 80/177, samples=1280
+[train] chb01 fold 2 epoch 12: batch 90/177, samples=1440
+[train] chb01 fold 2 epoch 12: batch 100/177, samples=1600
+[train] chb01 fold 2 epoch 12: batch 110/177, samples=1760
+[train] chb01 fold 2 epoch 12: batch 120/177, samples=1920
+[train] chb01 fold 2 epoch 12: batch 130/177, samples=2080
+[train] chb01 fold 2 epoch 12: batch 140/177, samples=2240
+[train] chb01 fold 2 epoch 12: batch 150/177, samples=2400
+[train] chb01 fold 2 epoch 12: batch 160/177, samples=2560
+[train] chb01 fold 2 epoch 12: batch 170/177, samples=2720
+[train] chb01 fold 2 epoch 12: batch 177/177, samples=2820
+[validation] chb01 fold 2 epoch 12: 940 windows
+[epoch] chb01 fold 2 12/50  time=68.7s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9986  误报数=1  FPR=0.0007  窗口误报/小时=0.0920
+  train: loss=0.0028  accuracy=0.9989  balanced=0.9989
+    precision=0.9993  recall=0.9986  F1=0.9989
+    specificity=0.9993  NPV=0.9986
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1420  FP=1  FN=2  TN=1397
+    samples=2820  positive=1422  predicted_positive=1421
+  [敏感度与误报] validation: sensitivity=0.8924  误报数=122  FPR=0.2618  窗口误报/小时=33.6603
+  validation: loss=0.4943  accuracy=0.8160  balanced=0.8153
+    precision=0.7761  recall=0.8924  F1=0.8302
+    specificity=0.7382  NPV=0.8709
+    AUC-PR=0.9456  AUC-ROC=0.9359
+    TP=423  FP=122  FN=51  TN=344
+    samples=940  positive=474  predicted_positive=545
+  best_val_loss=0.4692  epochs_without_improvement=2
+[train] chb01 fold 2 epoch 13/50: 177 batches
+[train] chb01 fold 2 epoch 13: batch 10/177, samples=160
+[train] chb01 fold 2 epoch 13: batch 20/177, samples=320
+[train] chb01 fold 2 epoch 13: batch 30/177, samples=480
+[train] chb01 fold 2 epoch 13: batch 40/177, samples=640
+[train] chb01 fold 2 epoch 13: batch 50/177, samples=800
+[train] chb01 fold 2 epoch 13: batch 60/177, samples=960
+[train] chb01 fold 2 epoch 13: batch 70/177, samples=1120
+[train] chb01 fold 2 epoch 13: batch 80/177, samples=1280
+[train] chb01 fold 2 epoch 13: batch 90/177, samples=1440
+[train] chb01 fold 2 epoch 13: batch 100/177, samples=1600
+[train] chb01 fold 2 epoch 13: batch 110/177, samples=1760
+[train] chb01 fold 2 epoch 13: batch 120/177, samples=1920
+[train] chb01 fold 2 epoch 13: batch 130/177, samples=2080
+[train] chb01 fold 2 epoch 13: batch 140/177, samples=2240
+[train] chb01 fold 2 epoch 13: batch 150/177, samples=2400
+[train] chb01 fold 2 epoch 13: batch 160/177, samples=2560
+[train] chb01 fold 2 epoch 13: batch 170/177, samples=2720
+[train] chb01 fold 2 epoch 13: batch 177/177, samples=2820
+[validation] chb01 fold 2 epoch 13: 940 windows
+[epoch] chb01 fold 2 13/50  time=64.2s  lr=0.0005
+  [敏感度与误报] train: sensitivity=0.9986  误报数=0  FPR=0.0000  窗口误报/小时=0.0000
+  train: loss=0.0018  accuracy=0.9993  balanced=0.9993
+    precision=1.0000  recall=0.9986  F1=0.9993
+    specificity=1.0000  NPV=0.9986
+    AUC-PR=1.0000  AUC-ROC=1.0000
+    TP=1420  FP=0  FN=2  TN=1398
+    samples=2820  positive=1422  predicted_positive=1420
+  [敏感度与误报] validation: sensitivity=0.8734  误报数=120  FPR=0.2575  窗口误报/小时=33.1085
+  validation: loss=0.4417  accuracy=0.8085  balanced=0.8080
+    precision=0.7753  recall=0.8734  F1=0.8214
+    specificity=0.7425  NPV=0.8522
+    AUC-PR=0.9434  AUC-ROC=0.9352
+    TP=414  FP=120  FN=60  TN=346
+    samples=940  positive=474  predicted_positive=534
+  best_val_loss=0.4417  epochs_without_improvement=0
+[train] chb01 fold 2 epoch 14/50: 177 batches
+[train] chb01 fold 2 epoch 14: batch 10/177, samples=160

@@ -1,0 +1,18 @@
+{
+  "completed_folds": 101,
+  "skipped_targets": [
+    {
+      "patient": "chb11",
+      "reason": "insufficient events or negatives"
+    },
+    {
+      "patient": "chb12",
+      "reason": "insufficient events or negatives"
+    },
+    {
+      "patient": "chb17",
+      "reason": "no METHOD features: chb17"
+    }
+  ],
+  "excluded_test_patient": "chb24"
+}

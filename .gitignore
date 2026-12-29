@@ -1,0 +1,16 @@
+# 作用：限定本仓库提交代码、说明和三个种子的最终结果。
+# 输入：Git扫描的工作目录；输出：忽略本地EEG、缓存及新训练中间文件。
+__pycache__/
+*.pyc
+.venv/
+.deps/
+.cache/
+.tmp/
+ECG_data/
+data/features/
+data/features_before_method/
+data/features_before_ica/
+data/method_snn_cache/
+reproduced/
+*_checkpoint.pth
+*.zip
